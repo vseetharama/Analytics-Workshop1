@@ -61,3 +61,8 @@ Thumbs.db
 instance/
 .webassets-cache
 PLAN.md
+venv/
+.env
+__pycache__/
+*.pyc
+.git/

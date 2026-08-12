@@ -3,3 +3,4 @@ Flask
 
 # PostgreSQL adapter for Python
 psycopg2-binary
+gunicorn
